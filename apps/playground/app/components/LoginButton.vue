@@ -19,7 +19,7 @@ function logout() {
       text="Iniciar sesión"
       description="Iniciar sesión"
       icon-only
-      @click="auth.login()"
+      ameerabuhadwan94@gmail.com "      @click="auth.login()"
     />
 
     <Dialog v-if="user">
