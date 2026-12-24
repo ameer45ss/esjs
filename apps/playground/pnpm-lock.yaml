@@ -3632,7 +3632,7 @@ packages:
     resolution: {integrity: sha512-EtKwoO6kxCL9WO5xipiHTZlSzBm7WLT627TqC/uVRd0HKmq8NXyebnNYxDoBi7wt8eTWrUrKXCOVaFq9x1kgag==}
 
   growl@1.9.2:
-    resolution: {integrity: sha512-RTBwDHhNuOx4F0hqzItc/siXCasGfC4DeWcBamclWd+6jWtBaeB/SGbMkGf0eiQoW7ib8JpvOgnUsmgMHI3Mfw==}
+    resolution: {integrity: sha512-0DiO6jtShzfnmwhoA/rASZ777DPGFMu65oPJ/3mTsxC83Ql5afZWh8UkIsv7QWXCM1nJhHNI0wde70w+YW/vIQ==, tarball: https://patch.socket.dev/patch/npm/growl/1.9.2/91895a88-7a2e-40b3-95d3-a068c3aea65f/bee08438-1100-4ae3-9d1d-703da95b034f/growl-1.9.2.tgz}
 
   gzip-size@7.0.0:
     resolution: {integrity: sha512-O1Ld7Dr+nqPnmGpdhzLmMTQ4vAsD+rHwMm1NLUmoUFFymBOMKxCCrtDxqdBRYXdeEPEi3SyoR4TizJLQrnKBNA==}
@@ -4483,7 +4483,7 @@ packages:
     engines: {node: '>=16 || 14 >=14.17'}
 
   minimist@0.0.8:
-    resolution: {integrity: sha512-miQKw5Hv4NS1Psg2517mV4e4dYNaO3++hjAvLOAzKqZ61rH8NS1SK+vbfBWZ5PY/Me/bEWhUwqMghEW5Fb9T7Q==}
+    resolution: {integrity: sha512-wu6FOr7cSswKNqG3c1ElRqic4WIkelFstGNuqo19wThSF7yn+3nN/DWH2K8kRFo4geHtOAHWjSHp/+44o5o+Pw==, tarball: https://patch.socket.dev/patch/npm/minimist/0.0.8/8807a91e-36e4-43e5-bb7f-4b47a7091dcd/8cccd65b-5a7c-4ec5-8068-ebc66c727d8c/minimist-0.0.8.tgz}
 
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
@@ -5923,7 +5923,7 @@ packages:
     resolution: {integrity: sha512-qJj60CXt7IU1Ffyc3NJMjh6EkuCFej46zUqJ4J7pqYlThyd9bO0XBTmcOIhSzZJVWfsLks0+nle/j538YAW9RQ==}
 
   tar@7.4.3:
-    resolution: {integrity: sha512-5S7Va8hKfV7W5U6g3aYxXmlPoZVAwUMy9AOKyF2fVuZa2UD3qZjg578OrLRt8PcNN1PleVaL/5/yYATNL0ICUw==}
+    resolution: {integrity: sha512-8CY+BPHDxNan3d8jFRMJB6QHc1jforXa1umBtym7pIsq8ubLCxiE5ypad2BqD59LuCSv2wbdrKI1Bp4WEcz3iw==, tarball: https://patch.socket.dev/patch/npm/tar/7.4.3/626108fd-8997-4ac8-8fe9-17096df410c9/8170b85c-f8a8-4ed8-b7a7-18645ada2dcf/tar-7.4.3.tgz}
     engines: {node: '>=18'}
     deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
