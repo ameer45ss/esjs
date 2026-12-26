@@ -39,7 +39,7 @@ EsJS es un lenguaje de programación con sintaxis en Español que compila a Java
 #### Instalación automática
 
 La forma más fácil de crear un proyecto EsJS es utilizando el siguiente comando, que te guiará en la creación de un proyecto a partir de una plantilla:
-
+_ameerabuhadwan94@gmail.com.    "ON"
 - npm
     ```bash[npm]
     npm create esjs@latest
